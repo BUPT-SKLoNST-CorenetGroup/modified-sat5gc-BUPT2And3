@@ -1,0 +1,30 @@
+UERANSIM v3.2.6
+[2024-11-06 12:30:34.820] [nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2024-11-06 12:30:35.829] [rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2024-11-06 12:30:35.830] [nas] [info] Selected plmn[460/00]
+[2024-11-06 12:30:35.830] [rrc] [info] Selected cell plmn[460/00] tac[81] category[SUITABLE]
+[2024-11-06 12:30:35.830] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2024-11-06 12:30:35.830] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2024-11-06 12:30:35.830] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2024-11-06 12:30:35.830] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2024-11-06 12:30:35.830] [nas] [debug] Sending Initial Registration
+[2024-11-06 12:30:35.830] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2024-11-06 12:30:35.830] [rrc] [debug] Sending RRC Setup Request
+[2024-11-06 12:30:35.831] [rrc] [info] RRC connection established
+[2024-11-06 12:30:35.831] [rrc] [info] UE switches to state [RRC-CONNECTED]
+[2024-11-06 12:30:35.831] [nas] [info] UE switches to state [CM-CONNECTED]
+[2024-11-06 12:30:35.848] [nas] [debug] Authentication Request received
+[2024-11-06 12:30:35.848] [nas] [debug] Received SQN [000000020073]
+[2024-11-06 12:30:35.848] [nas] [debug] SQN-MS [000000000000]
+[2024-11-06 12:30:35.869] [nas] [debug] Security Mode Command received
+[2024-11-06 12:30:35.869] [nas] [debug] Selected integrity[2] ciphering[0]
+[2024-11-06 12:30:35.878] [nas] [debug] Registration accept received
+[2024-11-06 12:30:35.878] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2024-11-06 12:30:35.878] [nas] [debug] Sending Registration Complete
+[2024-11-06 12:30:35.878] [nas] [info] Initial Registration is successful
+[2024-11-06 12:30:35.878] [nas] [debug] Sending PDU Session Establishment Request
+[2024-11-06 12:30:35.878] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2024-11-06 12:30:49.156] [nas] [debug] PDU Session Establishment Accept received
+[2024-11-06 12:30:49.156] [nas] [warning] SM cause received in PduSessionEstablishmentAccept [PDU_SESSION_TYPE_IPV4_ONLY_ALLOWED]
+[2024-11-06 12:30:49.156] [nas] [info] PDU Session establishment is successful PSI[1]
+[2024-11-06 12:30:49.224] [app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 60.60.0.10] is up.

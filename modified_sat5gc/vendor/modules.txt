@@ -1,0 +1,63 @@
+# github.com/aead/cmac v0.0.0-20160719120800-7af84192f0b1
+## explicit
+github.com/aead/cmac
+# github.com/ishidawataru/sctp v0.0.0-20210226210310-f2269e66cdee
+## explicit
+github.com/ishidawataru/sctp
+# github.com/issue9/autoinc v1.0.7
+## explicit
+github.com/issue9/autoinc
+# github.com/labstack/echo v3.3.10+incompatible
+## explicit
+github.com/labstack/echo
+# github.com/labstack/gommon v0.3.0
+## explicit
+github.com/labstack/gommon/color
+github.com/labstack/gommon/log
+# github.com/looplab/fsm v0.2.0
+## explicit
+github.com/looplab/fsm
+# github.com/mattn/go-colorable v0.1.2
+github.com/mattn/go-colorable
+# github.com/mattn/go-isatty v0.0.9
+github.com/mattn/go-isatty
+# github.com/valyala/bytebufferpool v1.0.0
+github.com/valyala/bytebufferpool
+# github.com/valyala/fasttemplate v1.0.1
+github.com/valyala/fasttemplate
+# github.com/wmnsk/go-pfcp v0.0.11
+## explicit
+github.com/wmnsk/go-pfcp/ie
+github.com/wmnsk/go-pfcp/internal/logger
+github.com/wmnsk/go-pfcp/internal/utils
+github.com/wmnsk/go-pfcp/message
+# go.uber.org/atomic v1.9.0
+## explicit
+go.uber.org/atomic
+# go.uber.org/multierr v1.7.0
+## explicit
+go.uber.org/multierr
+# go.uber.org/zap v1.19.1
+## explicit
+go.uber.org/zap
+go.uber.org/zap/buffer
+go.uber.org/zap/internal/bufferpool
+go.uber.org/zap/internal/color
+go.uber.org/zap/internal/exit
+go.uber.org/zap/zapcore
+# golang.org/x/crypto v0.0.0-20191011191535-87dc89f01550
+golang.org/x/crypto/acme
+golang.org/x/crypto/acme/autocert
+# golang.org/x/net v0.0.0-20210405180319-a5a99cb37ef4
+golang.org/x/net/idna
+# golang.org/x/sys v0.0.0-20210510120138-977fb7262007
+golang.org/x/sys/internal/unsafeheader
+golang.org/x/sys/unix
+# golang.org/x/text v0.3.3
+golang.org/x/text/secure/bidirule
+golang.org/x/text/transform
+golang.org/x/text/unicode/bidi
+golang.org/x/text/unicode/norm
+# gopkg.in/yaml.v3 v3.0.0-20210107192922-496545a6307b
+## explicit
+gopkg.in/yaml.v3

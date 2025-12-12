@@ -1,0 +1,904 @@
+BPF object (xdp_entry_kern) listing avail --progsec names
+ xdp_entry_point
+ xdp_PSA1_entry_point
+ xdp_PSA2_entry_point
+ xdp_non_entry_point
+Success: Loaded BPF-object(xdp_entry_kern.o) and used section(xdp_entry_point)
+ - XDP prog attached on device:veth11(ifindex:7)
+
+xdp_entry_kern.c avaliable maps:
+ my_fars
+ m_redirect_interfaces
+ m_redirect_map
+ m_teid_pdr
+ m_ueip_pdr
+ m_dnip_pdr
+ psa1_ueip_pdr
+ m_arp_table
+Success: dest_ip : 0xac8c80a, redirect tx is veth1, tx_index is 0x8
+Success: dest_ip : 0x6664640a, redirect tx is veth9, tx_index is 0x3
+Success: dest_ip : 0x666e6e0a, redirect tx is veth5, tx_index is 0x5
+Success: dest_ip : 0x20a1414, redirect tx is veth11, tx_index is 0x7
+92 39 86 D7 21 A8 
+dest ip is 0xac8c80a , updating map...
+F6 55 81 F3 EB 32 
+dest ip is 0x6664640a, updating map...
+B6 EE B6 E7 48 AE 
+dest ip is 0x666e6e0a, updating map...
+56 A4 7A 91 B1 E3 
+dest ip is 0x20a1414, updating map...
+Succeed to init test rules for ulcl
+Initialization Succeed on veth11
+Keep the process running
+0
+cjson error...
+2 seconds have passed
+0
+Success create pdr with teid: 0xcb
+Success create pdr with teid: 0xc9
+Success create pdr with teid: 0xd5
+Success create pdr with teid: 0xc8
+Success create pdr with teid: 0xca
+Success create pdr with teid: 0xd3
+after cJSON pdr
+---------------------------------------------------------
+teid: 1
+outer_header_creation_ip4addr: 180930570
+dest_interface: 0
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 3
+curr_size: 0
+---------------------------------------------------------
+teid: 1
+outer_header_creation_ip4addr: 180930570
+dest_interface: 0
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 4
+curr_size: 1
+---------------------------------------------------------
+teid: 0
+outer_header_creation_ip4addr: 34870292
+dest_interface: 1
+outer_header_creation_desc: 1024
+apply_action: 1
+far_id: 5
+curr_size: 2
+---------------------------------------------------------
+teid: 1
+outer_header_creation_ip4addr: 180930570
+dest_interface: 0
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 10
+curr_size: 3
+---------------------------------------------------------
+teid: 2
+outer_header_creation_ip4addr: 180930570
+dest_interface: 0
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 13
+curr_size: 4
+---------------------------------------------------------
+teid: 201
+outer_header_creation_ip4addr: 1701078026
+dest_interface: 1
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 6
+curr_size: 5
+---------------------------------------------------------
+teid: 0
+outer_header_creation_ip4addr: 184554516
+dest_interface: 1
+outer_header_creation_desc: 1024
+apply_action: 1
+far_id: 7
+curr_size: 6
+---------------------------------------------------------
+teid: 203
+outer_header_creation_ip4addr: 1701735946
+dest_interface: 1
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 8
+curr_size: 7
+---------------------------------------------------------
+teid: 0
+outer_header_creation_ip4addr: 34214932
+dest_interface: 1
+outer_header_creation_desc: 1024
+apply_action: 1
+far_id: 9
+curr_size: 8
+---------------------------------------------------------
+teid: 200
+outer_header_creation_ip4addr: 1717855242
+dest_interface: 1
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 1
+curr_size: 9
+---------------------------------------------------------
+teid: 202
+outer_header_creation_ip4addr: 1718513162
+dest_interface: 1
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 2
+curr_size: 10
+---------------------------------------------------------
+teid: 211
+outer_header_creation_ip4addr: 1701078026
+dest_interface: 1
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 16
+curr_size: 11
+---------------------------------------------------------
+teid: 2
+outer_header_creation_ip4addr: 180930570
+dest_interface: 0
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 20
+curr_size: 12
+---------------------------------------------------------
+teid: 2
+outer_header_creation_ip4addr: 180930570
+dest_interface: 0
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 14
+curr_size: 13
+---------------------------------------------------------
+teid: 213
+outer_header_creation_ip4addr: 1701735946
+dest_interface: 1
+outer_header_creation_desc: 256
+apply_action: 1
+far_id: 18
+curr_size: 14
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passed
+0
+2 seconds have passe

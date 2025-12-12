@@ -1,0 +1,12 @@
+info:
+  serviceName: nsmf_pdusession
+  serviceId: smf_001
+  description: nsmf_pdusession_service
+
+config:
+  deployment:
+    ipv4_addr: 127.0.0.1
+    port: 20777
+  tls:
+    cert: /src/skl6g/nf_services/smf/nsmf_pdusession/auth/cert.pem
+    key: /src/skl6g/nf_services/smf/nsmf_pdusession/auth/key.pem

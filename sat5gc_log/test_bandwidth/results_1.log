@@ -1,0 +1,22 @@
+===================================
+Testing with bandwidth: 10M
+Running iperf2 test...
+Running ping test...
+Throughput: 10.5 Mbits/sec
+Jitter: 0.516 ms
+Packet Loss Rate: 0%
+Average Latency: 6.990 ms
+CPU Usage: 76.67%
+Memory Usage: 17.67%
+Test completed for bandwidth: 10M
+===================================
+Testing with bandwidth: 30M
+Running iperf2 test...
+Running ping test...
+Throughput: 27.9 Mbits/sec
+Jitter: 0.523 ms
+Packet Loss Rate: 0.078%
+Average Latency: 1830.440 ms
+CPU Usage: 66.88%
+Memory Usage: 17.77%
+Test completed for bandwidth: 30M

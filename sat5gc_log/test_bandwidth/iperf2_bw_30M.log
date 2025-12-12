@@ -1,0 +1,14 @@
+------------------------------------------------------------
+Client connecting to 20.20.20.2, UDP port 5201
+Sending 1470 byte datagrams, IPG target: 373.84 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 60.60.0.10 port 54332 connected with 20.20.20.2 port 5201
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-2.0000 sec  7.50 MBytes  31.5 Mbits/sec
+[  1] 2.0000-4.0000 sec  7.49 MBytes  31.4 Mbits/sec
+[  1] 4.0000-6.0000 sec  7.51 MBytes  31.5 Mbits/sec
+[  1] 6.0000-8.0000 sec  7.49 MBytes  31.4 Mbits/sec
+[  1] 8.0000-10.0000 sec  7.51 MBytes  31.5 Mbits/sec
+[  1] 0.0000-10.0008 sec  37.5 MBytes  31.5 Mbits/sec
+[  1] Sent 26754 datagrams

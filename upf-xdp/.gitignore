@@ -1,0 +1,9 @@
+.vscode/
+
+common/*.o
+
+libbpf/src/build/
+
+src/bpf/*.o
+src/bpf/*.ll
+src/bpf/xdp_loader

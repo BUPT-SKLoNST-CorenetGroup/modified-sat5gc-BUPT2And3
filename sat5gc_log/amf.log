@@ -1,0 +1,263 @@
+2024/11/06 12:30:29 raw addr: [2 0 150 12 10 200 200 101 0 0 0 0 0 0 0 0]
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v3.3.10-dev
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:8082
+NAS BYTE PDU = 7e004179000d0164f0000000000001400214362e04f0f0f0f0
+encodeBuffer.len = 25
+No ieId for FiveGSMobileIdentity
+sqnString:  000000020073
+
+ak_x =  d14801045803
+opc_x =  feb2bec8cd045996cba36a9c3fa2d89b
+sqn_x =  000000020073
+sqnXorAk_x =  d14801065870
+sqnFromXor_x =  000000020073
+转换类型的sqnmsUL =  230107185043568
+sqnXorAk in hex: d14801065870
+cal_sqnxorak =  230107185043568
+mac =  17357448829355445165
+mac_a =  [240 226 11 191 32 192 75 173]
+increase sqnExtend =  [0 0 0 0 0 2 0 116]
+increase sqn =  [0 0 0 2 0 116]
+NAS BYTE PDU = 7e00572d10bf2cab54a81508a3ad2cb2e4de9b292b
+encodeBuffer.len = 21
+sqnString:  000000020073
+
+In BuildSecurityModeCommand, sqnTmp =  000000020073
+
+SQN in DerivateKamf: [0 0 0 2 0 115]
+Kausf: 3eada476ae00349f47b986f949aeafc22e48837733c20ae8d0dfa9e48ea85cf1
+
+
+Kseaf: bcdd5c5f5bc67396ebd6a3f0f63d29323190b8e6851c566becc1369442b53724
+Kamf: f47fb39534522a6121f18a090de622671032b2c6ff0cb105253f5d0e02df003b
+
+
+KnasEncstr: 084c1d06260e402b8a1903320135d1a5
+KnasIntstr: 651890185214cabe8e875e06b99c4067
+0 604193660l
+ieSecurityCapability encode
+imeiSV encode
+addtionalSI encode
+Buffer: 7e038cedc203007e005d020004f0f0f0f0e1360100
+NAS BYTE PDU = 7e041bb36830007e005e7700094573806121856151f17100267e004179000d0164f0000000000001400214361001002e04f0f0f0f02f050401010203530100
+encodeBuffer.len = 63
+No ieId for FiveGSMobileIdentity
+sqnString:  000000020073
+
+In BuildSecurityModeCommand, sqnTmp =  000000020073
+
+SQN in DerivateKamf: [0 0 0 2 0 115]
+Kausf: 3eada476ae00349f47b986f949aeafc22e48837733c20ae8d0dfa9e48ea85cf1
+
+
+Kseaf: bcdd5c5f5bc67396ebd6a3f0f63d29323190b8e6851c566becc1369442b53724
+Kamf: f47fb39534522a6121f18a090de622671032b2c6ff0cb105253f5d0e02df003b
+
+
+KnasEncstr: 084c1d06260e402b8a1903320135d1a5
+KnasIntstr: 651890185214cabe8e875e06b99c4067
+NAS BYTE PDU = 7e02f1c3f16d017e0043
+encodeBuffer.len = 10
+NAS BYTE PDU = 7e028126e0a0027e00670100152e0101c1ffff91a12801007b000780000a00000d00120181220401010203250908696e7465726e6574
+encodeBuffer.len = 54
+{1 1 1  0 0x4000230090 internet}
+1 66051
+Registered
+CommonProcedureULNASTransport in 
+NAS: PDU Session Establishment Accept
+7e020c6b0c09027e00680100452e0101c211000901000631310101ff09060103e80103e859322905013c3c000a2204010102037900060920410101097b000880000d0408080808250908696e7465726e65741201
+NAS BYTE PDU = 7e004179000d0164f0000000000001400214362e04f0f0f0f0
+encodeBuffer.len = 25
+No ieId for FiveGSMobileIdentity
+sqnString:  000000020074
+
+ak_x =  d14801045803
+opc_x =  feb2bec8cd045996cba36a9c3fa2d89b
+sqn_x =  000000020074
+sqnXorAk_x =  d14801065877
+sqnFromXor_x =  000000020074
+转换类型的sqnmsUL =  230107185043575
+sqnXorAk in hex: d14801065877
+cal_sqnxorak =  230107185043575
+mac =  11841665542790190828
+mac_a =  [164 86 12 18 66 254 22 236]
+increase sqnExtend =  [0 0 0 0 0 2 0 117]
+increase sqn =  [0 0 0 2 0 117]
+NAS BYTE PDU = 7e00572d10bf2cab54a81508a3ad2cb2e4de9b292b
+encodeBuffer.len = 21
+sqnString:  000000020074
+
+In BuildSecurityModeCommand, sqnTmp =  000000020074
+
+SQN in DerivateKamf: [0 0 0 2 0 116]
+Kausf: 7f4ed9b303f6c4452048d91962ed36aafff2fb8872d01ad8e7c55259ad0fbad2
+
+
+Kseaf: 40001220e59ef04b6bda7a631a76c4532422fa209926c6de09fc0ea8cfb00d1e
+Kamf: c1c8dfb84f0228cb9be9438560ec169fa8f8f439fc350f650f468675741d1335
+
+
+KnasEncstr: 749330324a03466a96a3e5fc163315d2
+KnasIntstr: d08ff75a824f1818996130b6cb545a42
+0 805511532l
+ieSecurityCapability encode
+imeiSV encode
+addtionalSI encode
+Buffer: 7e030630bd8e007e005d020004f0f0f0f0e1360100
+NAS BYTE PDU = 7e04c1ade332007e005e7700094573806121856151f17100267e004179000d0164f0000000000001400214361001002e04f0f0f0f02f050401010203530100
+encodeBuffer.len = 63
+No ieId for FiveGSMobileIdentity
+sqnString:  000000020074
+
+In BuildSecurityModeCommand, sqnTmp =  000000020074
+
+SQN in DerivateKamf: [0 0 0 2 0 116]
+Kausf: 7f4ed9b303f6c4452048d91962ed36aafff2fb8872d01ad8e7c55259ad0fbad2
+
+
+Kseaf: 40001220e59ef04b6bda7a631a76c4532422fa209926c6de09fc0ea8cfb00d1e
+Kamf: c1c8dfb84f0228cb9be9438560ec169fa8f8f439fc350f650f468675741d1335
+
+
+KnasEncstr: 749330324a03466a96a3e5fc163315d2
+KnasIntstr: d08ff75a824f1818996130b6cb545a42
+start: 604055504l
+7e 604055505l
+0 604055506l
+56 604055507l
+0 604055508l
+Sqn Xor Ak: d14801065870
+start printf secureNasMessage
+7e 3 0 0 
+start: 604193655l
+7e 604193656l
+0 604193657l
+5d 604193658l
+-----------------------------------------
+SubMessage Content: 00 7e 00 5d 02 00 04 f0 f0 f0 f0 e1 36 01 00 
+subMessageStart: 
+key: 651890185214cabe8e875e06b99c4067
+-----------------------------------------
+count: 0
+Current directory: /home/u/experiment/06/sat5gc/modified_sat5gc/skl6g/nf_services/amf/namf_communication
+============In IA_5g128aes_Calculate ==================
+kint: 651890185214cabe8e875e06b99c4067
+data: 
+key: 65 18 90 18 52 14 ca be 8e 87 5e 06 b9 9c 40 67 
+msg_len: 8
+msg: 00 7e 00 5d 02 00 04 f0 f0 f0 f0 e1 36 01 00 
+=========================================================
+-----------------Inside CalculateCMAC-----------------
+count: 0
+bearer: 1
+direction: 1
+receive data_len: 15
+key:651890185214cabe8e875e06b99c4067
+data:007e005d020004f0f0f0f0e1360100
+result = 8cedc203
+-----------------Outside CalculateCMAC-----------------
+authenticationCode : 8cedc203
+start printf secureNasMessage
+7e 2 0 1 
+1 604573239l
+start: 604573239l
+7e 604573240l
+0 604573241l
+42 604573242l
+fiveGSTrackingAreaIdentityList : length 5
+-----------------------------------------
+SubMessage Content: 01 7e 00 42 01 01 77 00 0b 02 64 f0 00 ca fe 00 00 00 00 01 54 07 00 64 f0 00 00 00 51 15 05 04 01 01 02 03 5e 01 06 16 01 2c 
+subMessageStart: ~
+key: 651890185214cabe8e875e06b99c4067
+-----------------------------------------
+count: 1
+Current directory: /home/u/experiment/06/sat5gc/modified_sat5gc/skl6g/nf_services/amf/namf_communication
+============In IA_5g128aes_Calculate ==================
+kint: 651890185214cabe8e875e06b99c4067
+data: ~
+key: 65 18 90 18 52 14 ca be 8e 87 5e 06 b9 9c 40 67 
+msg_len: 8
+msg: 01 7e 00 42 01 01 77 00 0b 02 64 f0 00 ca fe 00 00 00 00 01 54 07 00 64 f0 00 00 00 51 15 05 04 01 01 02 03 5e 01 06 16 01 2c 
+=========================================================
+-----------------Inside CalculateCMAC-----------------
+count: 1
+bearer: 1
+direction: 1
+receive data_len: 42
+key:651890185214cabe8e875e06b99c4067
+data:017e0042010177000b0264f000cafe000000000154070064f000000051150504010102035e010616012c
+result = c008975e
+-----------------Outside CalculateCMAC-----------------
+authenticationCode : c008975e
+start: 805377952l
+7e 805377953l
+0 805377954l
+56 805377955l
+0 805377956l
+Sqn Xor Ak: d14801065877
+start printf secureNasMessage
+7e 3 0 0 
+start: 805511527l
+7e 805511528l
+0 805511529l
+5d 805511530l
+-----------------------------------------
+SubMessage Content: 00 7e 00 5d 02 00 04 f0 f0 f0 f0 e1 36 01 00 
+subMessageStart: 
+key: d08ff75a824f1818996130b6cb545a42
+-----------------------------------------
+count: 0
+Current directory: /home/u/experiment/06/sat5gc/modified_sat5gc/skl6g/nf_services/amf/namf_communication
+============In IA_5g128aes_Calculate ==================
+kint: d08ff75a824f1818996130b6cb545a42
+data: 
+key: d0 8f f7 5a 82 4f 18 18 99 61 30 b6 cb 54 5a 42 
+msg_len: 8
+msg: 00 7e 00 5d 02 00 04 f0 f0 f0 f0 e1 36 01 00 
+=========================================================
+-----------------Inside CalculateCMAC-----------------
+count: 0
+bearer: 1
+direction: 1
+receive data_len: 15
+key:d08ff75a824f1818996130b6cb545a42
+data:007e005d020004f0f0f0f0e1360100
+result = 0630bd8e
+-----------------Outside CalculateCMAC-----------------
+authenticationCode : 630bd8e
+start printf secureNasMessage
+7e 2 0 1 
+1 805646647l
+start: 805646647l
+7e 805646648l
+0 805646649l
+42 805646650l
+fiveGSTrackingAreaIdentityList : length 5
+-----------------------------------------
+SubMessage Content: 01 7e 00 42 01 01 77 00 0b 02 64 f0 00 ca fe 00 00 00 00 02 54 07 00 64 f0 00 00 00 51 15 05 04 01 01 02 03 5e 01 06 16 01 2c 
+subMessageStart: ~
+key: d08ff75a824f1818996130b6cb545a42
+-----------------------------------------
+count: 1
+Current directory: /home/u/experiment/06/sat5gc/modified_sat5gc/skl6g/nf_services/amf/namf_communication
+============In IA_5g128aes_Calculate ==================
+kint: d08ff75a824f1818996130b6cb545a42
+data: ~
+key: d0 8f f7 5a 82 4f 18 1NAS BYTE PDU = 7e025c258a51017e0043
+encodeBuffer.len = 10
+NAS BYTE PDU = 7e02bb8e4885027e00670100152e0101c1ffff91a12801007b000780000a00000d00120181220401010203250908696e7465726e6574
+encodeBuffer.len = 54
+{1 1 1  0 0x40000ae678 internet}
+1 66051
+Registered
+CommonProcedureULNASTransport in 
+NAS: PDU Session Establishment Accept
+7e02d9799e90027e00680100452e0101c211000901000631310101ff09060103e80103e859322905010a2d00052204010102037900060920410101097b000880000d0408080808250908696e7465726e65741201
